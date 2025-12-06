@@ -1,0 +1,37 @@
+# Sales data aggregation configuration
+# This file demonstrates the standard aggregation pattern
+
+aggregation:
+  name: sales_by_region_and_product
+  # Pattern: groupBy specifies fields to group records
+  groupBy:
+    - region
+    - product_category
+  
+  # Pattern: aggregations specifies functions to apply
+  aggregations:
+    # Pattern: Each aggregation has name (output field), function, and field (input field)
+    - name: total_sales
+      function: sum
+      field: amount
+    
+    # Pattern: count function doesn't need a field (counts records)
+    - name: transaction_count
+      function: count
+      field: null
+    
+    # Pattern: avg calculates average of field values
+    - name: average_amount
+      function: avg
+      field: amount
+    
+    # Pattern: min finds minimum value
+    - name: min_amount
+      function: min
+      field: amount
+    
+    # Pattern: max finds maximum value
+    - name: max_amount
+      function: max
+      field: amount
+

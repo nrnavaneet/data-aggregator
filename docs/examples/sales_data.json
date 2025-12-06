@@ -1,0 +1,33 @@
+[
+  {
+    "region": "US",
+    "product_category": "Electronics",
+    "amount": 1500.50,
+    "date": "2024-01-15"
+  },
+  {
+    "region": "US",
+    "product_category": "Electronics",
+    "amount": 2200.75,
+    "date": "2024-01-16"
+  },
+  {
+    "region": "EU",
+    "product_category": "Electronics",
+    "amount": 1800.00,
+    "date": "2024-01-15"
+  },
+  {
+    "region": "US",
+    "product_category": "Clothing",
+    "amount": 500.00,
+    "date": "2024-01-15"
+  },
+  {
+    "region": "EU",
+    "product_category": "Clothing",
+    "amount": 750.25,
+    "date": "2024-01-16"
+  }
+]
+
